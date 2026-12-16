@@ -79,7 +79,23 @@ contains
     rc = ESMF_SUCCESS
 
     ! Get pointer to export state
-    call dshr_state_getfldptr(exportState, 'Sa_ephyto1UVA', fldptr1=Sa_ephyto1UVA, rc=rc) ! need to change
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto1UVA', fldptr1=Sa_ephyto1UVA, rc=rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto1UVB', fldptr1=Sa_ephyto1UVB, rc=rc) 
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto1UVC', fldptr1=Sa_ephyto1UVC, rc=rc) 
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto5UVA', fldptr1=Sa_ephyto5UVA, rc=rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto5UVB', fldptr1=Sa_ephyto5UVB, rc=rc) 
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto5UVC', fldptr1=Sa_ephyto5UVC, rc=rc) 
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto7UVA', fldptr1=Sa_ephyto7UVA, rc=rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto7UVB', fldptr1=Sa_ephyto7UVB, rc=rc) 
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call dshr_state_getfldptr(exportState, 'Sa_ephyto7UVC', fldptr1=Sa_ephyto7UVC, rc=rc) 
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
 
     ! Get pointer to stream data that will be used below - if the
@@ -88,7 +104,22 @@ contains
     ! cmip7 uv forcing
     call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto1UVA', strm_Sa_ephyto1UVA, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
-  
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto1UVB', strm_Sa_ephyto1UVB, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto1UVC', strm_Sa_ephyto1UVC, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVA', strm_Sa_ephyto5UVA, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVB', strm_Sa_ephyto5UVB, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVC', strm_Sa_ephyto5VC, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVA', strm_Sa_ephyto7UVA, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVB', strm_Sa_ephyto7UVB, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVC', strm_Sa_ephyto7VC, rc)
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
 
     ! determine module variable
     use_cmip7_uv = .true.
