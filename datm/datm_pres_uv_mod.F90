@@ -112,13 +112,13 @@ contains
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
     call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVB', strm_Sa_ephyto5UVB, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
-    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVC', strm_Sa_ephyto5VC, rc)
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto5UVC', strm_Sa_ephyto5UVC, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
     call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVA', strm_Sa_ephyto7UVA, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
     call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVB', strm_Sa_ephyto7UVB, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
-    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVC', strm_Sa_ephyto7VC, rc)
+    call shr_strdata_get_stream_pointer(sdat, 'Sa_ephyto7UVC', strm_Sa_ephyto7UVC, rc)
     if (ChkErr(rc,__LINE__,u_FILE_u)) return
 
     ! determine module variable
