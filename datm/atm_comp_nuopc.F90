@@ -78,6 +78,9 @@ module cdeps_datm_comp
   use datm_pres_o3_mod          , only : datm_pres_o3_advertise
   use datm_pres_o3_mod          , only : datm_pres_o3_init_pointers
   use datm_pres_o3_mod          , only : datm_pres_o3_advance
+  use datm_pres_uv_mod          , only : datm_pres_uv_advertise
+  use datm_pres_uv_mod          , only : datm_pres_uv_init_pointers
+  use datm_pres_uv_mod          , only : datm_pres_uv_advance
 
   use datm_pres_co2_mod         , only : datm_pres_co2_advertise
   use datm_pres_co2_mod         , only : datm_pres_co2_init_pointers
@@ -387,6 +390,9 @@ contains
        call datm_pres_aero_advertise(fldsExport)
     end if
 
+    ! Prescribed UV fields are available independently of the DATM datamode.
+    call datm_pres_uv_advertise(fldsExport)
+
     ! Advertise fields that ARE datamode specific
     select case (trim(datamode))
     case ('CORE2_NYF', 'CORE2_IAF')
@@ -654,6 +660,10 @@ contains
           if (ChkErr(rc,__LINE__,u_FILE_u)) return
        end if
 
+       ! Initialize prescribed UV stream pointers (independent of datamode)
+       call datm_pres_uv_init_pointers(exportState, sdat, rc)
+       if (ChkErr(rc,__LINE__,u_FILE_u)) return
+
        ! Initialize datamode module pointers
        select case (trim(datamode))
        case('CORE2_NYF','CORE2_IAF')
@@ -729,6 +739,9 @@ contains
        call datm_pres_aero_advance()
        if (ChkErr(rc,__LINE__,u_FILE_u)) return
     end if
+
+    call datm_pres_uv_advance()
+    if (ChkErr(rc,__LINE__,u_FILE_u)) return
 
     ! Determine data-mode specific behavior
     call ESMF_TraceRegionEnter('datm_datamode')

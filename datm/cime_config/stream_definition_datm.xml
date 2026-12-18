@@ -5518,4 +5518,49 @@
     <stream_readmode>single</stream_readmode>
   </stream_entry>
 
+
+  <!-- Prescribed hourly instantaneous ultraviolet dosage forcing, used by all DATM datamodes. -->
+  <stream_entry name="presuv">
+    <stream_meshfile>
+<meshfile>/glade/campaign/cesm/cesmdata/inputdata/share/meshes/fv1.9x2.5_141008_ESMFmesh_c20191001.nc</meshfile>
+    </stream_meshfile>
+    <stream_datafiles>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-01.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-02.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-03.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-04.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-05.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-06.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-07.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-08.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-09.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-10.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-11.nc</file>
+      <file>/glade/derecho/scratch/jcoupe/CPLHIST/EinhPI_284PPM_CNL01/monthly/CESM214_tuvcpl_waccm6_marbl4p2z_CNL01_PICPOC_EinhPI.cpl.ha2x1hi.0005-12.nc</file>
+        
+    </stream_datafiles>
+    <stream_datavars>
+      <var>a2x1hi_Sa_ephyto1UVA  Sa_ephyto1UVA</var>
+      <var>a2x1hi_Sa_ephyto1UVB  Sa_ephyto1UVB</var>
+      <var>a2x1hi_Sa_ephyto1UVC  Sa_ephyto1UVC</var>
+      <var>a2x1hi_Sa_ephyto5UVA  Sa_ephyto5UVA</var>
+      <var>a2x1hi_Sa_ephyto5UVB  Sa_ephyto5UVB</var>
+      <var>a2x1hi_Sa_ephyto5UVC  Sa_ephyto5UVC</var>
+      <var>a2x1hi_Sa_ephyto7UVA  Sa_ephyto7UVA</var>
+      <var>a2x1hi_Sa_ephyto7UVB  Sa_ephyto7UVB</var>
+      <var>a2x1hi_Sa_ephyto7UVC  Sa_ephyto7UVC</var>
+    </stream_datavars>
+    <stream_lev_dimname>null</stream_lev_dimname>
+    <stream_mapalgo><mapalgo>bilinear</mapalgo></stream_mapalgo>
+    <stream_vectors>null</stream_vectors>
+    <stream_year_align>1850</stream_year_align>
+    <stream_year_first>5</stream_year_first>
+    <stream_year_last>5</stream_year_last>
+    <stream_offset>0</stream_offset>
+    <stream_tintalgo><tintalgo>nearest</tintalgo></stream_tintalgo>
+    <stream_taxmode><taxmode>cycle</taxmode></stream_taxmode>
+    <stream_dtlimit><dtlimit>1.e30</dtlimit></stream_dtlimit>
+    <stream_readmode>single</stream_readmode>
+  </stream_entry>
+
 </stream_data>

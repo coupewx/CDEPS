@@ -426,6 +426,8 @@ def _create_namelists(case, confdir, inst_string, infile, nmlgen, data_list_path
     streamlist = nmlgen.get_streams()
     if type(streamlist) == type(str()):
         streamlist = []
+    # Prescribed UV dosage rates are available for every DATM datamode.
+    streamlist.append("presuv")
     if datm_presaero != "none":
         streamlist.append("presaero.{}".format(datm_presaero))
     if datm_presndep != "none":
